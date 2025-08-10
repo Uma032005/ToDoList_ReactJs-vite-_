@@ -37,6 +37,8 @@ npm install
 
 # Run development server
 npm run dev
+
+
 📸 Screenshots
 <img width="1913" height="986" alt="image" src="https://github.com/user-attachments/assets/2f215014-67cf-4d4f-9add-751d8f25ba6b" />
 
